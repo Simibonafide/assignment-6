@@ -1,0 +1,22 @@
+[
+  {
+    "id": "a35e7fba-f95e-463b-ab01-c995d45103d2",
+    "name": "John",
+    "price": 23,
+    "category": "Food",
+    "description": "food stuff",
+    "stock": 9,
+    "createdAt": "2026-02-27T22:48:27.015Z",
+    "isActive": true
+  },
+  {
+    "id": "480ad872-11c4-4570-b911-142bf84942d2",
+    "name": "Simi",
+    "price": 50,
+    "category": "Electronics",
+    "description": "electric devices",
+    "stock": 2,
+    "createdAt": "2026-02-27T22:49:06.036Z",
+    "isActive": true
+  }
+]

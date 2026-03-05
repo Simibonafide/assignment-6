@@ -1,0 +1,20 @@
+{
+  "name": "assignment-6",
+  "version": "1.0.0",
+  "description": "assignment 6",
+  "homepage": "https://github.com/Simibonafide/assignment-6#readme",
+  "bugs": {
+    "url": "https://github.com/Simibonafide/assignment-6/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Simibonafide/assignment-6.git"
+  },
+  "license": "ISC",
+  "author": "Simi",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
