@@ -17,13 +17,4 @@ const login = asyncHandler(async (req, res, next) => {
   });
 });
 
-const refresh = asyncHandler(async (req, res, next) => {
-  const { refreshToken } = req.body;
-  const accessToken = await authService.refreshToken(refreshToken);
-  res.json({
-    success: true,
-    accessToken: accessToken,
-  });
-});
-
-export { register, login, refresh };
+export { register, login };

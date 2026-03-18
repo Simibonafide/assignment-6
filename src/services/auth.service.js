@@ -3,7 +3,7 @@ import bcrypt from "bcrypt";
 import { v4 as uuidv4 } from "uuid";
 import { generateAccessToken } from "../utils/jwt.js";
 
-const DATA_FILE = "./repository/admin.json";
+const DATA_FILE = "./src/data/users.json";
 
 async function readData() {
   const data = await fs.readFile(DATA_FILE, "utf8");
@@ -29,10 +29,9 @@ async function register(userData) {
 
   const newUser = {
     id: uuidv4(),
-    email: userData.email,
     name: userData.name,
+    email: userData.email,
     password: hashedPassword,
-    role: "admin",
   };
 
   authUsers.push(newUser);
@@ -42,7 +41,6 @@ async function register(userData) {
     id: newUser.id,
     name: newUser.name,
     email: newUser.email,
-    role: newUser.role,
   };
 }
 
@@ -50,38 +48,25 @@ async function login({ email, password }) {
   const users = await readData();
   const user = users.find((u) => u.email === email);
   if (!user) {
-    throw new Error("unauthorized");
+    throw new Error("invalid email or password");
   }
 
   const isPasswordMatch = await bcrypt.compare(password, user.password);
   if (!isPasswordMatch) {
-    throw new Error("unauthorized");
+    throw new Error("invalid email or password");
   }
 
   const successUser = {
-    id: user.id,
+    id: uuidv4(),
     name: user.name,
     email: user.email,
-    role: user.role,
   };
 
   const accessToken = generateAccessToken(successUser);
 
   return {
-    id: user.id,
-    name: user.name,
-    email: user.email,
     accessToken: accessToken,
   };
 }
 
-async function refresh(oldRefreshToken) {
-  const users = await readData();
-  const user = users.find((u) => u.refresh === oldRefreshToken);
-
-  if (!user) throw new Error("Invalid refresh Token");
-
-  return generateAccessToken(user);
-}
-
-export { register, login, refresh };
+export { register, login };

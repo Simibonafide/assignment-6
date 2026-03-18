@@ -1,12 +1,12 @@
 import express from "express";
 import * as productController from "../controllers/product.contoller.js";
+import authMiddleware from "../middlewares/auth.middleware.js";
 
 const router = express.Router();
 
 router.get("/", productController.getProducts);
-router.post("/id", productController.createProduct);
-router.put("/:id", productController.updateProduct);
-router.patch("/product/:id", productController.pacthProduct);
-router.delete("/:id", productController.deleteProduct);
+router.post("/", authMiddleware, productController.createProduct);
+router.patch("/:id", authMiddleware, productController.updateProduct);
+router.delete("/:id", authMiddleware, productController.deleteProduct);
 
 export default router;

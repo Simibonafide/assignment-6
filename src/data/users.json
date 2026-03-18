@@ -1,16 +1,34 @@
 [
   {
-    "id": 1772230590246,
-    "name": "semilore",
-    "age": 30,
-    "gender": "O",
-    "dateAdded": "2026-02-27T22:16:30.246Z"
+    "id": "39e45137-3647-4551-9e95-a093b550c1cb",
+    "email": "simi@gmail.com",
+    "name": "Simi Ogunyemi",
+    "password": "$2b$10$w.YURET667Py8HdQSXKC0eca8ly8/pBVZqfF20YOXOcPcYFWIb3tu"
   },
   {
-    "id": 1772230668693,
-    "name": "simi",
-    "age": 25,
-    "gender": "M",
-    "dateAdded": "2026-02-27T22:17:48.693Z"
+    "id": "3d6e010d-cd6f-4620-9c84-302f4f92f880",
+    "email": "john@gmail.com",
+    "name": "John Smith",
+    "password": "$2b$10$dnwskCDe2MW4OqeKHQHfmexfJ5MhzWgZm55ow3Rq1XofdYKeMHtTi"
+  },
+  {
+    "id": "34cc2cba-4c7f-45f1-a4b5-a0daba5ed928",
+    "email": "number@mail.com",
+    "password": "$2b$10$czZ.9TF3ZDmTXvxYayNFae0/aJZZEgP1Jta6Q6vw6.AzTUJV1aUhq"
+  },
+  {
+    "id": "97c0f84b-57f4-41a4-8ede-21bec9e4b18d",
+    "email": "number@mail",
+    "password": "$2b$10$deaEJ2DF6hQtI5bopVj5R.Vojk9bC7yJIIckGw/tZz2rMfh.8k0hy"
+  },
+  {
+    "id": "b356722d-03c2-4b91-bb10-cbae8ccbc6ea",
+    "email": "number@gmail",
+    "password": "$2b$10$cZ3fFsfnyuKPJoGk3mwME.f0xlwB8Tv6HPfB3LOEKf1iap8dEfWdK"
+  },
+  {
+    "id": "d48ab0fc-2564-45b0-8b22-e3363b23f3c3",
+    "email": "numbe@gmail",
+    "password": "$2b$10$LfBcDuaXs9QCsDvSv2q8bufBR7/BgMvT9HQ1Mk9SkDLhQphrL.nyG"
   }
 ]

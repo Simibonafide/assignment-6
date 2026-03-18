@@ -31,20 +31,6 @@ const updateProduct = asyncHandler(async (req, res, next) => {
   });
 });
 
-const pacthProduct = asyncHandler(async (req, res, next) => {
-  const updated = await productService.pacthProduct(req.params.id, req.body);
-  if (!updated) {
-    return res.status(404).json({
-      success: false,
-      data: updated,
-    });
-  }
-  return res.json({
-    success: true,
-    data: updated,
-  });
-});
-
 const deleteProduct = asyncHandler(async (req, res, next) => {
   const deleted = await productService.deleteProduct(req.params.id);
   if (!deleted) {
@@ -55,10 +41,4 @@ const deleteProduct = asyncHandler(async (req, res, next) => {
   res.status(204).json();
 });
 
-export {
-  getProducts,
-  createProduct,
-  updateProduct,
-  deleteProduct,
-  pacthProduct,
-};
+export { getProducts, createProduct, updateProduct, deleteProduct };

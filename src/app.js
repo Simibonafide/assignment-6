@@ -11,7 +11,7 @@ app.use("/products", productRoutes);
 app.use("/auth", authRoutes);
 app.use(errorMiddleware);
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3008;
 
 app.listen(PORT, () => {
   console.log(`server running on port http://localhost:${PORT}`);

@@ -13,14 +13,13 @@ const authMiddleware = async (req, res, next) => {
   }
 
   try {
-    
     const SECRET = process.env.JWT_SECRET;
     const decoded = jwt.verify(token, SECRET);
     req.user = decoded;
 
     next();
   } catch (error) {
-    next(new Error("Invalid Token"));
+    next(new Error("unauthorized"));
   }
 };
 

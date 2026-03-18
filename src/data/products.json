@@ -4,19 +4,47 @@
     "name": "John",
     "price": 23,
     "category": "Food",
-    "description": "food stuff",
     "stock": 9,
-    "createdAt": "2026-02-27T22:48:27.015Z",
-    "isActive": true
+    "createdAt": "2026-02-27T22:48:27.015Z"
   },
   {
     "id": "480ad872-11c4-4570-b911-142bf84942d2",
     "name": "Simi",
     "price": 50,
     "category": "Electronics",
-    "description": "electric devices",
     "stock": 2,
-    "createdAt": "2026-02-27T22:49:06.036Z",
-    "isActive": true
+    "createdAt": "2026-02-27T22:49:06.036Z"
+  },
+  {
+    "id": "1ff5a5ae-3706-4b42-b385-6ae84070b842",
+    "name": "Richard",
+    "price": 80,
+    "category": "clothes",
+    "stock": 3,
+    "createdAt": "2026-03-18T01:07:46.354Z"
+  },
+  {
+    "id": "862c6740-5162-4a04-88c0-417f5f22a11c",
+    "name": "Richard",
+    "price": 80,
+    "category": "Food",
+    "stock": 3,
+    "createdAt": "2026-03-18T01:08:36.092Z"
+  },
+  {
+    "id": "a35e777d-b555-450b-abfc-55b2b5f537a3",
+    "name": "James",
+    "price": 70,
+    "category": "Electronics",
+    "stock": 9,
+    "createdAt": "2026-03-18T01:31:30.230Z"
+  },
+  {
+    "id": "26c0daaa-722b-40dd-8e98-92e652db7017",
+    "name": "James",
+    "price": 70,
+    "category": "Electronics",
+    "stock": 9,
+    "createdAt": "2026-03-18T01:31:37.963Z"
   }
 ]

@@ -1,7 +1,7 @@
 import fs from "fs/promises";
 import { v4 as uuidv4 } from "uuid";
 
-const DATA_FILE = "./repository/products.json";
+const DATA_FILE = "./src/data/products.json";
 
 async function readData() {
   const data = await fs.readFile(DATA_FILE, "utf8");
@@ -23,12 +23,10 @@ const getAll = async () => {
 const createProduct = async (productData) => {
   const products = await readData();
   const date = new Date();
-  const isActive = productData.isActive || true;
   const newProduct = {
     id: uuidv4(),
     ...productData,
-    createdAt: date.toISOString(),
-    isActive: isActive,
+    createdAt: date.toISOString()
   };
   products.push(newProduct);
   await writeData(products);
